@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/GitHubSpecKitDemo/bin/Debug/net10.0
+/.vs
+/GitHubSpecKitDemo/obj
